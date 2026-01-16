@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KYW - Know Your Weather</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hepta+Slab:wght@1..900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="bg-blur"></div>
+
+  <main class="app-wrapper">
+    <header>
+      <h1 class="main-title">KYW - Know Your Weather</h1>
+    </header>
+
+    <div class="weather-card">
+      <section class="hero-panel">
+        <img src="/partly-cloudy.jpg" alt="Current Weather Background" class="weather-img">
+
+        <div class="hero-content">
+          <div class="temp-group">
+            <h2 id="main-temp">--<span>°C</span></h2>
+          </div>
+
+          <div class="city-info">
+            <h3 id="city-name">Lagos</h3>
+            <p id="date">Monday 9 Jan 2026</p>
+          </div>
+
+          <div class="status-badge">
+            <span id="icon">🌥</span>
+            <p id="icon-text">Partly-Cloudy</p>
+          </div>
+        </div>
+      </section>
+
+      <aside class="details-panel">
+        <div class="search-container">
+          <div class="search-input-wrapper" id="search">
+            <i class="fa fa-search"></i>
+            <input type="text" placeholder="Search City" aria-label="Search City">
+          </div>
+          <button id="btn" class="search-trigger">Search</button>
+        </div>
+
+        
+
+        <section class="stats-grid">
+          <div class="stat-row">
+            <p>Pressure</p>
+            <span id="pressure">--</span>
+          </div>
+          <div class="stat-row">
+            <p>Visibility</p>
+            <span id="visibility">--</span>
+          </div>
+          <div class="stat-row">
+            <p>Clouds</p>
+            <span id="clouds">--</span>
+          </div>
+          <div class="stat-row">
+            <p>Rain</p>
+            <span id="rain">--</span>
+          </div>
+        </section>
+
+        <div class="bg-icon-deco" aria-hidden="true">🌥</div>
+      </aside>
+    </div>
+  </main>
+
+  <script src="/script.js"></script>
+</body>
+</html>
